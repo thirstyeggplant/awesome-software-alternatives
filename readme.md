@@ -95,6 +95,7 @@ Vendors can pay for placement on these; read the reviews, not the order.
 - [Blender](https://www.blender.org) - In place of Maya or 3ds Max for three-dimensional work.
 - [Scribus](https://www.scribus.net) - In place of InDesign for page layout.
 - [Audacity](https://www.audacityteam.org) - In place of Audition for recording and editing sound.
+- [DrawMini](https://drawmini.com) - In place of Microsoft Paint on Mac, Linux and Chromebook, in a browser tab; free, no account, local autosave and PNG export.
 
 ## Well-known swaps: talking and working together
 
