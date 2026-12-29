@@ -21,6 +21,7 @@ The first half is places to search. The second half is well-known swaps, one lin
 ## Directories of alternatives
 
 - [AlternativeTo](https://alternativeto.net) - Name a program and get the alternatives its users suggest, filtered by platform and licence.
+- [Altworthy](https://altworthy.com) - Find replacements for Big Tech apps and check who owns them, with dated sources and labelled paid placements.
 - [SaaSHub](https://www.saashub.com) - Alternatives to software and online services, with links to where each is discussed.
 - [Product Hunt](https://www.producthunt.com) - New products every day; each product's page lists others like it.
 - [LibHunt](https://www.libhunt.com) - Alternatives to software libraries and developer tools, ranked by activity.
